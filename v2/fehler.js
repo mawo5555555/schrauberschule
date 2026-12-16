@@ -24,7 +24,7 @@
   }, true);
   addEventListener('unhandledrejection', e => { const r = e.reason; log('versprechen', (r && (r.message || r)) || 'abgelehnt', r && r.stack && (/(\S+\.js)/.exec(r.stack) || [])[1]) });
   async function reset() {
-    try { const rs = await navigator.serviceWorker.getRegistrations(); await Promise.all(rs.map(r => r.unregister())) } catch (e) {}
+    try { const w = location.origin + '/' + location.pathname.split('/')[1] + '/', rs = await navigator.serviceWorker.getRegistrations(); await Promise.all(rs.filter(r => r.scope.startsWith(w)).map(r => r.unregister())) } catch (e) {}
     try { const ks = await caches.keys(); await Promise.all(ks.filter(k => /^ss-/.test(k)).map(k => caches.delete(k))) } catch (e) {}
     location.reload();
   }
