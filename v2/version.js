@@ -3,11 +3,12 @@
 // Beim Ändern: version, ggf. schema und news anpassen, CHANGELOG.md ergänzen.
 self.APP = {
   name: 'Schrauberschule',
-  version: '3.5.12',
+  version: '3.5.13',
   test: false,         // true = Testversion (alles frei)
   schema: 2,            // Schema-Version des Spielstands (nur erhöhen, wenn sich die Struktur ändert; dann Migration in migrate.js)
   date: '2026-12-16',
   news: [
+    { v: '3.5.13', t: 'iPad/Desktop: Der Installier-Hinweis verdeckt am Seitenende keinen Inhalt mehr. Spielstand unverändert.' },
     { v: '3.5.12', t: 'Offline-Speicher räumt nur noch eigene Daten auf: andere Apps auf dem iPhone bleiben unberührt. Spielstand unverändert.' },
     { v: '3.5.11', t: 'Spielstand besser geschützt (mehrere Kopien, Wiederfinden). Zurück-Knopf beim Lackieren und Waschen nicht mehr unter der iPhone-Leiste.' },
     { v: '3.5.10', t: 'Spielstand besser abgesichert, größere Tippflächen im Motor-Zusammenbau.' },

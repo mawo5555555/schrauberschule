@@ -37,3 +37,6 @@
 @media(prefers-reduced-motion:reduce){.inst-bk,.inst-sh,.inst-pill{animation:none}.inst-pulse,.inst-pop,.inst-rise{animation:none}.inst-pulse{opacity:.5;transform:scale(1.2)}.inst-stage .sc{transition:none}}
 /* M1: Pille war durch left:50% nur halb so breit (runder Klecks über den Karten) */
 .inst-pill{width:max-content;border-radius:22px;bottom:calc(76px + env(safe-area-inset-bottom))}
+
+/* 3.5.13: Hinweis-Pille verdeckt am Seitenende nichts (nur ab 700 px, solange sichtbar) */
+@media(min-width:700px){body:has(.inst-pill) main{padding-bottom:calc(150px + env(safe-area-inset-bottom))!important}}

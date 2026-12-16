@@ -5,6 +5,9 @@ Regel: 3.0.1 = Fehlerbehebung, 3.1.0 = neue Funktionen, 4.0.0 = große Neuerung.
 Neuer Spielstand-Aufbau → `APP.schema` um 1 erhöhen und in `v2/migrate.js` einen Schritt `MIGS[alt]` ergänzen.
 Ablauf Update: version.js ändern → Service Worker bekommt neuen Cache-Namen → Nutzer sieht „Neue Version verfügbar – Jetzt aktualisieren“ → danach „Was ist neu?“ (Text aus `APP.news`).
 
+## 3.5.13 (16.12.2026)
+- iPad/Desktop (ab 700 px Breite): Installier-Hinweis (schwebende Pille über der Leiste) überdeckt am Seitenende keinen Inhalt mehr (zusätzlicher Platz unten, nur solange der Hinweis sichtbar ist). iPhone unverändert. Spielstand unverändert.
+
 ## 3.5.12 (16.12.2026)
 - Alter Service Worker (`sw.js` im Hauptordner) löscht beim Aktivieren nur noch eigene Caches (Präfix `schrauberschule-`). Vorher hat er alle Caches von mawo5555555.github.io gelöscht, auch die anderer Apps und die v2-Caches `ss-core`/`ss-img`. Im alten, mit der Lernwerkstatt geteilten Cache `wt-v*` werden nur Einträge unter `/schrauberschule/` entfernt.
 - `v2/fehler.js` „Zurücksetzen“ meldet nur noch die Service Worker der Schrauberschule ab, nicht mehr alle der Adresse.
